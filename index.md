@@ -61,11 +61,14 @@ La Trobe University, Australia
 
 
 ## Publications  
-Total: 80 publications; 14 first author; 14 senior author  
-Since 2021 (last 5 yrs): 41 publications; 2 first author; 13 senior author  
-Google Scholar. Citations: 3638; h-index: 31; i10-index: 60  (11th Oct 2026) 
+Total: 82 publications; 14 first author; 16 senior author  
+Since 2021 (last 5 yrs): 43 publications; 2 first author; 15 senior author  
+Google Scholar. Citations: 3772; h-index: 32; i10-index: 61  (1st Dec 2026) 
 
 `2026`   
+- Gandasegui J, Fleitas P, Messa A, Gelaye W, Shao Y, Degarege D, Bedane D, Novela V, de Jesus Á, Dias J, Ambridge K, Sevilleno N, Bewsher A, Judah TK, Mandomando I, Enbiale W, Lawley T, Krolewiecki A, Muñoz J, **DOYLE SR** (2026) [Genome-resolved metagenomics reveals population-dependent gut microbiome responses to albendazole-ivermectin treatment](https://doi.org/10.64898/2026.11.10.26367728). medRxiv
+- Buddenborg SK, Morrison AA, Bewsher AC, Kieninger MR, Ng BL, Maitland K, Hart E, Bartley DJ, Duque-Correa MA, **DOYLE SR** (2026) [Optimisation of single-nuclei isolation and RNA sequencing of parasitic nematodes](https://doi.org/10.1016/j.ijpara.2026.105022). International Journal for Parasitology
+- Papaiakovou M, **DOYLE SR** (2026) [Towards implementing genomic epidemiology for helminth control and elimination](https://doi.org/10.1016/j.pt.2026.10.001). Trends in Parasitology
 - Novela V, Messa A, Fleitas PE, Grau-Pujol B, Gandasegui J, Sacoor C, Cossa A, Muchisse O, Jamine JC, Martinez-Valladares M, Munguambe K, Mandomando I, **DOYLE SR**, Muñoz J (2026) [Soil-transmitted helminth reinfection after anthelmintic treatment in schools with improved versus unimproved WASH infrastructure in Mozambique: a prospective cohort study](https://doi.org/10.64898/2026.09.02.26362032). medRxiv
 - WORMS-SEA Consortium (incl. **DOYLE SR**) (2026) [Ambient temperature storage of individual parasitic nematode larvae for whole genome sequencing](https://doi.org/10.1371/journal.pntd.0014363). PLoS NTD
 - Betous R, Lioutaud R, Petermann J, Jouffroy S, Jacquiet P, Guchen E, Courtot E, Bordes L, Guegnard F, Salle G, **DOYLE SR**, Lespine A (2026) [Sex-biased transcriptional rewiring of neuronal circuits associated with eprinomectin resistance in *Haemonchus contortus*](https://doi.org/10.64898/2026.07.20.739568). BioRxiv
@@ -85,7 +88,6 @@ Google Scholar. Citations: 3638; h-index: 31; i10-index: 60  (11th Oct 2026)
 - Buddenborg SK, **DOYLE SR** (2025) [Entering the spatial age of parasite genomics](https://www.cell.com/trends/parasitology/fulltext/S1471-4922(24)00349-0). Trends in Parasitology   
   
 `2024`  
-- Buddenborg SK, Morrison A, Fletcher AC, Kieninger MR, Ng BL, Maitland K, McIntyre J, Hart E, Bartley D, Duque-Correa MA, **DOYLE SR** (2024) [Optimisation of single-nuclei isolation and RNA sequencing of parasitic nematodes](https://doi.org/10.1101/2024.11.13.623282). BioRxiv 
 - Gandasegui J, Grau-Pujol B, Novela V, Muchisse O, Cambra-Pellejà M, Cossa A, Jamine JC, Sacoor C, Brienen EAT, Catala-Moll F, van Lieshout L, Martínez-Valladares M, Paredes R, Muñoz J, **DOYLE SR** (2024) [Deep-amplicon sequencing of the complete beta-tubulin gene in *Trichuris trichiura* before and after albendazole treatment](https://doi.org/10.1016/j.ijpddr.2024.100570). International Journal for Parasitology: Drugs and Drug Resistance
 - Attenborough T, Rawlinson KA, Diaz Soria CL, Ambridge K, Sankaranarayanan G, Graham J, Cotton JA, **DOYLE SR**, Rinaldi G, Berriman M (2024) [A single-cell atlas of the miracidium larva of *Schistosoma mansoni* reveals cell types, developmental pathways, and tissue architecture](https://doi.org/10.7554/eLife.95628). eLife
 - Power RI, **DOYLE SR**, Šlapeta J. (2024) [Whole genome amplification and sequencing of individual *Dirofilaria immitis* microfilariae](https://doi.org/10.1016/j.exppara.2024.108806). Experimental Parasitology
@@ -474,6 +476,6 @@ Isaac Newton Trust, ZonMw (the Netherlands Organisation for Health Research and 
 
 <!-- ### Footer
 
-Last updated: 11th October 2026 -->
+Last updated: 1st December 2026 -->
 
 
